@@ -20,6 +20,10 @@ It’s a great way to experiment, learn, and refine core design fundamentals whi
 - **CSS3** – for styling, responsiveness, and animations  
 
 ---
+## 🖼️ Preview
+
+<img width="1906" height="878" alt="image" src="https://github.com/user-attachments/assets/bedeb9df-bd82-4e28-9eb8-cde7adafe64f" />
+
 
 ## ✨ Features
 - 🎨 Beautiful and clean CSS styling  
